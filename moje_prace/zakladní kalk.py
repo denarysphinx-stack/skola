@@ -3,6 +3,7 @@
 print("Základní kalkulačka")
 a = float(input("Zadej první číslo: "))
 b = float(input("Zadej druhé číslo: "))
+# tyhle veci se zeptaji na cisla a, b a ulozi je do promennych a, b
 operace = input("Vyber operaci (+, -, *, /): ")
 while True:
     if operace == "+":
@@ -19,9 +20,9 @@ while True:
     else:
         print("Neplatná operace.")
     print(f"Výsledek: {vysledek}")
-
+#tyhle veci se zeptaji na operaci a podle toho provedou operaci a vypisi vysledek
     konec = input("Napis 'konec' pro ukončení programu, a nebo stiskni Enter pro pokračování: ")
     if konec == "konec":
         break
+#tohle by melo skoncit program pokud uzivatel napise konec, jinak se program opakuje
 #neco mi nejede nejde pokracovat
-#co to je s tim gitem tohle pisu abych to mohl znova poslat na tem git
