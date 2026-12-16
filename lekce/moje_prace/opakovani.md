@@ -1,0 +1,1 @@
+opakovani je jen projeti starsiho uciva = mnoziny a nejake print a & = pise se alt plus c 
